@@ -1,0 +1,35 @@
+h1 {
+	color: blue;
+	text-align: center;
+}
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f0f0f0;
+	width: 100%;
+	max-width: 1370px;
+	margin: 0 auto;
+}
+.img-warp {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin: 100px 0;
+	flex-wrap: wrap;
+	gap: 40px;
+}
+
+img {
+	width: 350px;
+	aspect-ratio: 1;
+	object-fit: cover;
+	cursor: pointer;
+	transition: .3s;
+	outline: calc(350px/2) solid #0009;
+	outline-offset: calc(350px/-2);
+	border-radius: 10px;
+
+}
+img:hover {
+	outline: 3px solid #4eddc4;
+	outline-offset: 10px;
+}
